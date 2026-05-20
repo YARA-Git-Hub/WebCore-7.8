@@ -27,6 +27,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    box-sizing: border-box;
     
   }
 .sidemenu-header {
@@ -34,7 +35,13 @@
     align-items: center;
     justify-content: space-between;
 }
-.btn-exit{
+.service-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;}
+
+
+    .btn-exit{
     width: 40px;
     height: 40px;
     background-color: #FF3E79;
@@ -119,7 +126,7 @@ opacity: 0.3;
 .side__footer{
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     margin-top: auto;
     padding-bottom: 50px;
 }
@@ -127,6 +134,7 @@ opacity: 0.3;
     display: flex;
     gap: 20px;
     justify-content: flex-start;
+    padding-top: 50px;
     
 }
 .icon {
@@ -167,6 +175,7 @@ opacity: 0.3;
     color: #1B1C21;
 
 }
+
 .language{
     width: 87px;
     height: 24px;
